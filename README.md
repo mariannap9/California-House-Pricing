@@ -18,10 +18,6 @@ censitários da Califórnia (dados do censo de 1990).
 └── README.md
 ```
 
-> Antes de entregar no Google Classroom, renomeie o notebook trocando
-> `SeuNome` pelo seu nome completo, conforme pedido no enunciado
-> (`Projeto_ML_California_NomeSobrenome.ipynb`).
-
 ## O que o notebook contém
 
 1. **Estudo guiado** — as 8 etapas de um projeto de ML (entendimento do
